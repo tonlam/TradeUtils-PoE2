@@ -641,21 +641,21 @@ public partial class TradeUtils
                                             var candidatePaths = new List<string>();
                                             if (!string.IsNullOrEmpty(assemblyDir))
                                             {
-                                                candidatePaths.Add(Path.Combine(assemblyDir, "sound", soundFileName));
-                                                candidatePaths.Add(Path.Combine(assemblyDir, "..", "sound", soundFileName));
-                                                candidatePaths.Add(Path.Combine(assemblyDir, "..", "..", "sound", soundFileName));
-                                                candidatePaths.Add(Path.Combine(assemblyDir, "..", "..", "..", "Source", "LiveSearch", "sound", soundFileName));
+                                                candidatePaths.Add(Path.Combine(assemblyDir, "sounds", soundFileName));
+                                                candidatePaths.Add(Path.Combine(assemblyDir, "..", "sounds", soundFileName));
+                                                candidatePaths.Add(Path.Combine(assemblyDir, "..", "..", "sounds", soundFileName));
+                                                candidatePaths.Add(Path.Combine(assemblyDir, "..", "..", "..", "Source", "LiveSearch", "sounds", soundFileName));
                                                 var replaced = assemblyDir.Replace("Temp", "Source");
                                                 if (!string.Equals(replaced, assemblyDir, StringComparison.OrdinalIgnoreCase))
                                                 {
-                                                    candidatePaths.Add(Path.Combine(replaced, "sound", soundFileName));
+                                                    candidatePaths.Add(Path.Combine(replaced, "sounds", soundFileName));
                                                 }
-                                                candidatePaths.Add(Path.Combine(assemblyDir, "..", "..", "Source", "LiveSearch", "sound", soundFileName));
+                                                candidatePaths.Add(Path.Combine(assemblyDir, "..", "..", "Source", "LiveSearch", "sounds", soundFileName));
                                             }
-                                            candidatePaths.Add(Path.Combine("sound", soundFileName));
-                                            candidatePaths.Add(Path.Combine(AppDomain.CurrentDomain.BaseDirectory ?? string.Empty, "sound", soundFileName));
-                                            candidatePaths.Add(Path.Combine(Directory.GetCurrentDirectory(), "sound", soundFileName));
-                                            candidatePaths.Add(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop), "ExileCore2", "Plugins", "Source", "LiveSearch", "sound", soundFileName));
+                                            candidatePaths.Add(Path.Combine("sounds", soundFileName));
+                                            candidatePaths.Add(Path.Combine(AppDomain.CurrentDomain.BaseDirectory ?? string.Empty, "sounds", soundFileName));
+                                            candidatePaths.Add(Path.Combine(Directory.GetCurrentDirectory(), "sounds", soundFileName));
+                                            candidatePaths.Add(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop), "ExileCore2", "Plugins", "Source", "LiveSearch", "sounds", soundFileName));
                                             string soundPath = null;
                                             foreach (var path in candidatePaths)
                                             {

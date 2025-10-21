@@ -1,2 +1,0 @@
-Build failed:
-[10/20/2025 8:42:29 AM, C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\TradeUtilsSettings.cs(75, 36)] CS0103: The name 'Render' does not exist in the current context
