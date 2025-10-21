@@ -1,0 +1,15 @@
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\obj\Debug\net8.0-windows\win-x64\TradeUtils.csproj.AssemblyReference.cache
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\obj\Debug\net8.0-windows\win-x64\TradeUtils.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\obj\Debug\net8.0-windows\win-x64\TradeUtils.AssemblyInfoInputs.cache
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\obj\Debug\net8.0-windows\win-x64\TradeUtils.AssemblyInfo.cs
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\obj\Debug\net8.0-windows\win-x64\TradeUtils.csproj.CoreCompileInputs.cache
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\obj\Debug\net8.0-windows\win-x64\TradeUtils.sourcelink.json
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Temp\TradeUtils\sound\pulse.wav
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Temp\TradeUtils\sound\pulserare.wav
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Temp\TradeUtils\sounds\ping.mp3
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Temp\TradeUtils\images\pick.png
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Temp\TradeUtils\TradeUtils.deps.json
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Temp\TradeUtils\TradeUtils.dll
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\obj\Debug\net8.0-windows\win-x64\TradeUtils.dll
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\obj\Debug\net8.0-windows\win-x64\refint\TradeUtils.dll
+C:\Users\Aleks\Desktop\ExileCore2\Plugins\Source\TradeUtils\obj\Debug\net8.0-windows\win-x64\ref\TradeUtils.dll
